@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bicho Bom |</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Bicho Bom </h1>
+        <p class="subtitulo">Sistema de cadastro de Pets</p>
+
+        <div class="formulario">
+
+            <h2>Pets</h2>
+
+            <form action="cadastrar.php" method="POST" enctype="multipart/form-data" >
+
+                <label for="nome">Nome do pet:</label>
+                <input type="text" id="nome" name="nome"
+                       placeholder="Nome completo: " required>
+
+                <label for="raca">Raça:</label>
+                <select id="raca" name="raca" required>
+                    <option value="">Selecione uma raca</option>
+                    <option value="Pitbul ">Pitbul</option>
+                    <option value="PUG ">PUG</option>
+                    <option value="Pastor Alemão">Pastor Alemão</option>
+                    <option value="Siamês">Siamês</option>
+                </select>
+
+                
+                <label for="sexo">Sexo:</label>
+                <select id="sexo" name="sexo" required>
+                    <option value="">Selecione </option>
+                    <option value="Macho ">Macho</option>
+                    <option value="Femêa">Fêmea</option>
+                    <option value="Outro">Outro</option> 
+                </select>
+
+                  <label for="especie">Espécie:</label>
+                <select id="especie" name="especie" required>
+                    <option value="">Selecione </option>
+                    <option value="Cchorro ">Cachorro</option>
+                    <option value="Gato">Gato</option>
+                    <option value="Reptil">Repetil</option> 
+                    <option value="Outro">Outro</option> 
+                </select>
+
+        
+                 <label for="tutor">Tutor</label>
+                <input type="text" id="tutor" name="tutor"
+                        placeholder="Tutor" required>
+
+                 <label for="idade">idade</label>
+                <input type="number" id="idade" name="idade"
+                        placeholder="Idade" required>
+
+
+
+                <button type="submit">Cadastrar pet</button>
+
+            </form>
+            <a href="lista_pets.php"><button>Ver Pets</button></a>
+
+        </div>
+
+        <p class="rodape">Bicho Bom  © 2026 | Pets</p>
+
+    </div>
+
+</body>
+</html>

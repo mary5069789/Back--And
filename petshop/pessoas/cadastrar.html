@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bicho Bom |Gerenciamento de Serviços</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<img src="logo_bicho_bom.png" alt="bicho" width="300">
+<body>
+
+    <div class="container">
+
+        <h1>Bicho Bom </h1>
+        <p class="subtitulo">Sistema de gerenciamento de serviços</p>
+
+        <div class="formulario">
+
+            <h2>Serviços</h2>
+
+            <form action="cadastrar.php" method="POST" enctype="multipart/form-data" >
+
+                <label for="nome">Nome do serviço:</label>
+                <input type="text" id="nome" name="nome"
+                       placeholder="Ex.: Banho e Tosa" required>
+
+                <label for="descricao">Descrição:</label>
+                <select id="descricao" name="descricao" required>
+                    <option value="">Selecione uma descricao</option>
+                    <option value="Limpeza e cortes ">Limpeza e cortes</option>
+                    <option value="Medicamentos e rotina ">Medicamentos e rotina</option>
+                    <option value="Etiqueta">Etiqueta</option>
+                    <option value="Transporte">Transporte</option>
+                </select>
+
+                <label for="preco">Preço de venda (R$):</label>
+                <input type="number" id="preco" name="preco"
+                       min="0.01" step="0.01" placeholder="Ex.: 180.90" required>
+
+                <label for="data">Data do agendamneto:</label>
+                <input type="date" id="data" name="data"
+                       min="2026-12-20" placeholder="Ex.: 2026-11-03" required>
+
+                 <label for="horario">Horario de agendamento:</label>
+                <input type="time" id="horario" name="horario"
+                       min="08:00"  max="19:00" placeholder="Ex.: 10:00" required>
+
+
+                <button type="submit">Cadastrar produto</button>
+
+            </form>
+            <a href="lista.php"><button>Ver produtos</button></a>
+
+        </div>
+
+        <p class="rodape">Bicho Bom  © 2026 | Gerenciamento de serviços</p>
+
+    </div>
+
+</body>
+</html>
